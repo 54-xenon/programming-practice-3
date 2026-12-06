@@ -1,7 +1,7 @@
 # Python 学習用リポジトリ
 
-Python の学習用コードを章ごとにまとめたリポジトリです。
-Docker 上の Python 3.12 環境で動かせるようにしています。
+Pythonの学習用の開発環境をdocker上で構築します。
+Docker上の Python 3.12 環境で動かせるようにしています。
 
 ## 構成
 
@@ -14,11 +14,14 @@ Docker 上の Python 3.12 環境で動かせるようにしています。
     ├── chapter10/         # 第10章のコード
     └── chapter11/         # 第11章のコード
 ```
+srcディレクトリ内にプログラムファイルを記述して行きます。
 
 ## 使用ライブラリ
 
 - Flask
 - NumPy
+
+追加したいモジュールは`requirements.txt`にて記述してください。バージョンの指定も可能ですが、バージョンによる影響を受けない場合は指定しなくても大丈夫です。
 
 ## 環境構築
 
@@ -59,4 +62,3 @@ pip install -r requirements.txt
 
 python src/chapter10/<ファイル名>.py
 ```
-# programming-practice-3
