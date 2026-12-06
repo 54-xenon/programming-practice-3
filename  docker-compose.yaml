@@ -5,3 +5,12 @@ services:
       - "5000:5000"
     volumes:
       - ./src:/app   # ホスト側の編集がそのまま反映される
+    environment:
+      - PYTHONUNBUFFERED=1
+    develop:
+      watch:
+        # volumesのマウントを書いてるから、このコンテナでsyncは使わないからコメントアウト
+        # - action: sync
+        #   path: ./src
+        - action: rebuild
+          path: requirements.txt
